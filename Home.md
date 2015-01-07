@@ -1,6 +1,6 @@
-Welcome to the Programmeer-project wiki!
+****Welcome to the Programmeer-project wiki!****
 
-Ruimtelijke visualisatie van het Nederlandse klimaat	 - 	Lennard Visser (10263330)
+****Ruimtelijke visualisatie van het Nederlandse klimaat	 - 	Lennard Visser (10263330)****
 
 Het doel van deze website is om een willekeurige gebruiker gemakkelijk en snel een overzicht te bieden van de ruimtelijke variatie van verschillende klimaatgerelateerde eigenschappen. Hier zullen onder andere de jaarlijkse en maandelijkse hoeveelheden neerslag en evapotranspiratie (eventueel ook evaporatie en transpiratie gescheiden), en de gemiddelde hoeveelheid zonnestraling, temperatuur en windkracht over een periode van 10 jaar ruimtelijk gevisualiseerd worden. Het doel van de website is dat de gebruiker toegang heeft tot een applicatie waarbij hij/zij met behulp van een druk op een knop de mogelijk heeft de gewenste klimaatgegevens op te vragen en voor analyse doeleinden ruimtelijk gevisualiseerd worden. Hierdoor hoeft een geinteresseerde gebruiker dus niet meer gegevens van verschillende weerstations over verschillende perioden zelf in kaart te brengen alvorens hij/zij tot de conclusie kan komen dat de neerlsag in 2010 in bepaalde gebieden hoger / lager was dan in 2005. Het project betreft een web applicatie die het analyseren van klimaatgegevens efficienter maakt.
 
