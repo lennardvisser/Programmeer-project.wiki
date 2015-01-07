@@ -6,7 +6,7 @@ Het doel van deze website is om een willekeurige gebruiker gemakkelijk en snel e
 
 Een eerste voorbeeld van hoe de web applicatie eruit zal gaan zien is:
 ![](http://www.weer.nl/uploads/pics/NL_rrr1981-2010_jaarlijks.png)
-Deze preliminary sketch stelt de ruimtelijke neerslag voor in het jaar 2010, waarbij alle weerstations zullen worden aangegeven (in de sketch rode vierkant). Tools die erbij komen zijn interactieve buttons om de periode of de gewenste klimaat variabele te wijzigen. Daarbij wordt het ook mogelijk om twee verschillende kaarten van Nederland met elkaar te vergelijken, hierbij kan zowel de periode als de variabele afwijken.
+Deze preliminary sketch stelt de ruimtelijke neerslag voor in periode 1981-2010, hierbij zullen op de webapplicatie vervolgens ook alle weerstations worden aangegeven. Tools die erbij komen zijn interactieve buttons om de periode of de gewenste klimaat variabele te wijzigen. Daarbij wordt het ook mogelijk om twee verschillende kaarten van Nederland met elkaar te vergelijken, hierbij kan zowel de periode als de variabele afwijken.
 
 Om de webapplicatie te creeeren is een D3 map van Nederland nodig, welke de gewenste interactiviteit van de applicatie mogelijk maakt. Daarnaast zijn de gegevens van de klimaat variabele per weerstation of gebied (eventueel provincie) in Nederland over de afgelopen 10 jaar nodig voor de ruimtelijke visualisatie van de gegevens, deze zijn allemaal verkrijgbaar op KNMI.nl.
 
